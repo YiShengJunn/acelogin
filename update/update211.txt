@@ -1,0 +1,24 @@
+{
+  "banner": "",
+  "banner_color": "blue",
+  "change_log": "",
+  "force": true,
+  "message": "",
+  "notice_once": false,
+  "offline_banner": "",
+  "offline_banner_color": "blue",
+  "revoked_machine_codes": [
+    "LWUVN-Y2692-MN9XA-W2CSS-SK65A",
+    "V9W5Y-T6GV5-RQDRL-UQNSU-ZU8QL",
+    "WLFDQ-XBYND-MJAUN-TTHL9-3UVGM",
+    "NK2AL-RJD47-5YE9N-R2NBG-2HER2",
+    "M8EBD-RHUQC-WYNKD-W5BNQ-FH2JH",
+    "J7APW-AJ4QA-NE9RX-ZVPX3-ABVYK"
+  ],
+  "signature": "dafe11935865dcc766895ef2bf833532cdee092484dfdaf3397a7de0d4a74bd32f7bae867377959ec6570038fe853a785a3655395d469c5936b56c0caa691702",
+  "title": "",
+  "url": "",
+  "url_macos": "",
+  "url_windows": "",
+  "version": "2.1.1"
+}
