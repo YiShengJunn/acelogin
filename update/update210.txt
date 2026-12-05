@@ -1,0 +1,19 @@
+{
+  "banner": "",
+  "banner_color": "blue",
+  "change_log": "网盘提取密码:6666\n网盘提取密码:6666\n网盘提取密码:6666\n修复了若干已知问题。\n\n点击下方更新按钮会跳转到网盘进行下载。输入网盘提取密码然后选择你对应系统的版本下载,新版本的注册机下载好，直接使用即可，无需再次输入激活码。旧版本的就可以删除了。\n如果遇到问题可以咨询卖家。",
+  "force": true,
+  "message": "",
+  "revoked_machine_codes": [
+    "LWUVN-Y2692-MN9XA-W2CSS-SK65A",
+    "V9W5Y-T6GV5-RQDRL-UQNSU-ZU8QL",
+    "WLFDQ-XBYND-MJAUN-TTHL9-3UVGM",
+    "NK2AL-RJD47-5YE9N-R2NBG-2HER2",
+    "M8EBD-RHUQC-WYNKD-W5BNQ-FH2JH",
+    "J7APW-AJ4QA-NE9RX-ZVPX3-ABVYK"
+  ],
+  "signature": "78ad6399fc2ed919c2db90fa8b39eaa81efd27c1c1fdc1a915c019c5fb8f3dd469d28fd8088855f924d1e619ecc840c2fe3b6b7924eb1683d58c1a851db55008",
+  "title": "",
+  "url": "https://wwbaf.lanzout.com/b0xxs94oh",
+  "version": "2.1.1"
+}
