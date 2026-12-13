@@ -1,7 +1,7 @@
 {
   "banner": "",
   "banner_color": "blue",
-  "change_log": "",
+  "change_log": "网盘提取密码:6666\n网盘提取密码:6666\n网盘提取密码:6666\n优化了下注册流程用于缓解最近出现的注册失败的问题，最近ACE风控变得严格了，如果出现E001或E004报错，关闭注册机静置一会儿重试即可。\n\n点击下方更新按钮会跳转到网盘进行下载。输入网盘提取密码然后选择你对应系统的版本下载,新版本的注册机下载好，直接使用即可，无需再次输入激活码。旧版本注册机就可以删除了。\n如果遇到问题可以咨询卖家。",
   "force": true,
   "message": "",
   "notice_once": false,
@@ -16,10 +16,10 @@
     "J7APW-AJ4QA-NE9RX-ZVPX3-ABVYK",
     "ZS7B7-T3QMC-NGD4A-T2763-QL959"
   ],
-  "signature": "78ad532c4e2b13c1e7fc95a307f37ac876783216df63a1a1880789e3e73d9fa084667239fca72def1a1ed4bd6fe58b75a0cae88ba3816ec59f8649eaec64a40b",
+  "signature": "c3298d1a9ace0ae916454c8220a02715f58537cbc075cc8a9875157b12d19a861e98536c16cbecdb00294838ae9c1b84ee17c9cba91accc3b925fb67a066f60c",
   "title": "",
-  "url": "",
-  "url_macos": "",
-  "url_windows": "",
-  "version": "2.1.1"
+  "url": "https://wwbaf.lanzout.com/b0xxs94oh",
+  "url_macos": "https://wwbaf.lanzout.com/iwwAM4jkz22d",
+  "url_windows": "https://wwbaf.lanzout.com/iBpt54jkxskf",
+  "version": "2.2.0"
 }
