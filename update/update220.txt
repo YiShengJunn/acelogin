@@ -18,7 +18,7 @@
     "J7APW-AJ4QA-NE9RX-ZVPX3-ABVYK",
     "ZS7B7-T3QMC-NGD4A-T2763-QL959"
   ],
-  "signature": "9dd4fa02b77f63a0b3c76c946feceb0ac545c675ab7e1e018e3dc50a1e7e126b4d719ebbb2fbdc2269c608c470ed013d2cd4ca8a54a06f43cd350d89b6f5af0c",
+  "signature": "1445f3ce1daba2a10bb81d2e41c748a386593d2f2d47a60fcb5ba03dd0e6567889c6188b2d774fbbfc228823818ab7ee496d97cf6dc40e5ee998ef3df43aa709",
   "title": "",
   "url": "https://wwbaf.lanzout.com/b0xxs94oh",
   "url_macos": "https://wwbaf.lanzout.com/iblKB4juummd",
