@@ -2,9 +2,10 @@
   "banner": "",
   "banner_color": "blue",
   "blocked_email_domains": [],
-  "change_log": "",
+  "change_log": "网盘提取密码:6666\n网盘提取密码:6666\n网盘提取密码:6666\n修复了无法注册的问题，ACE的风控又升级了。\n\n点击下方更新按钮会跳转到网盘进行下载。输入网盘提取密码然后选择你对应系统的版本下载,新版本的注册机下载好，直接使用即可，无需再次输入激活码。旧版本注册机就可以删除了。\n如果遇到问题可以咨询卖家。",
+  "email_provider": "one",
   "force": true,
-  "message": "ACE又又又又加强了注册风控，注册机暂时不可用，在修了，在修了",
+  "message": "",
   "notice_once": false,
   "offline_banner": "",
   "offline_banner_color": "blue",
@@ -17,10 +18,10 @@
     "J7APW-AJ4QA-NE9RX-ZVPX3-ABVYK",
     "ZS7B7-T3QMC-NGD4A-T2763-QL959"
   ],
-  "signature": "36e113611860f33f9de43541c407d1c50cc389d5253796ed468883f3ca628e6c4e74344d76b1d88246821f60cfae326434224c9bc7b74ec88415d89b2eeca509",
-  "title": "维护通知",
+  "signature": "9dd4fa02b77f63a0b3c76c946feceb0ac545c675ab7e1e018e3dc50a1e7e126b4d719ebbb2fbdc2269c608c470ed013d2cd4ca8a54a06f43cd350d89b6f5af0c",
+  "title": "",
   "url": "https://wwbaf.lanzout.com/b0xxs94oh",
-  "url_macos": "",
-  "url_windows": "",
-  "version": "2.2.0"
+  "url_macos": "https://wwbaf.lanzout.com/iblKB4juummd",
+  "url_windows": "https://wwbaf.lanzout.com/ioM0E4juuc9a",
+  "version": "2.2.1"
 }
